@@ -31,14 +31,6 @@
 
 ---
 
-## 🏆 Featured Projects
-
-| 🌟 Project | 💡 Description | 🛠️ Tech Stack |
-| :--- | :--- | :--- |
-| **[Project Name 1](link-to-repo)** | A sleek frontend application designed for seamless user interaction. | React, JS, HTML |
-| **[Project Name 2](link-to-repo)** | A predictive machine learning model leveraging large datasets. | Python, Scikit-Learn |
-| **[Project Name 3](link-to-repo)** | Core algorithmic problem-solving and logic building repository. | C++, OOP |
-
 <br>
 
 <div align="center">
