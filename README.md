@@ -8,7 +8,7 @@
 
 ## 👨‍💻 About Me
 
-* 🎓 **The Journey:** I'm a 2nd-year B.Tech engineering student learning core CSE in MIT World Peace University
+* 🎓 **The Journey:** I'm a 3rd-year B.Tech engineering student learning core CSE in MIT World Peace University
 * 🧠 **The Stack:** Performing codes in **C++ and Python**, and currently diving deep into the fascinating worlds of **Artificial Intelligence** and **Data Science**.
 * 🌐 **The Canvas:** I also enjoy building dynamic web experiences using **React, JavaScript, and HTML**.
 * 🎮 **The Downtime:** When I'm away from the softwares, **I'm soulfully uplifting**
