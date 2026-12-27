@@ -1,0 +1,4 @@
+{
+  "color": {"bg":"#09090B","surface":"#141418","line":"#29292F","accent":"#FF2345","fg":"#F4F4F5","muted":"#A1A1AA","signal":"#A3E635"},
+  "layout": {"desktopMargin":56,"mobileMargin":36,"chamfer":28}
+}

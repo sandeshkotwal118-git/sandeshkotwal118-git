@@ -1,0 +1,72 @@
+{
+  "brand": "SANDESH.OS",
+  "name": ["SANDESH", "KOTWAL"],
+  "username": "sandeshkotwal118-git",
+  "build": "BUILD Y3 / TY CSE",
+  "status": "IN DEVELOPMENT",
+  "tagline": ["ENGINEERING INTELLIGENCE.", "BUILDING WHAT'S NEXT."],
+  "location": "Pune, Maharashtra, India",
+  "education": "TY CSE, MIT-WPU",
+  "roles": [
+    {"text": "CS ENGINEERING STUDENT", "tag": "identity"},
+    {"text": "AI / ML LEARNER", "tag": "model"},
+    {"text": "COMPUTER VISION EXPLORER", "tag": "vision"},
+    {"text": "CYBERSECURITY ENTHUSIAST", "tag": "security"},
+    {"text": "C++ PROBLEM SOLVER", "tag": "logic"}
+  ],
+  "about": "Computer Science Engineering student exploring artificial intelligence, machine learning, computer vision and cybersecurity. Interested in building intelligent systems that solve real-world problems.",
+  "focus": "Intelligent systems, AI/ML and cybersecurity",
+  "projects": [
+    {"id": "sutra", "name": "S.U.T.R.A.", "title": "Smart Urban Traffic & Response Architecture",
+     "line": "Edge-AI traffic node that uses vision and siren audio to clear the way for emergency vehicles.",
+     "category": "COMPUTER VISION / URBAN SYSTEMS", "status": "TEAM PROJECT · 5 MEMBERS",
+     "stack": ["Python", "YOLOv8", "OpenCV", "MediaPipe", "SciPy", "Flask"],
+     "url": "https://github.com/NishadCodes18/S.U.T.R.A.-Moving-Traffic-Saving-Lives"},
+    {"id": "acre", "name": "A.C.R.E.", "title": "Autonomous Cyber Resilience Engine",
+     "line": "A concept for security analysis and threat response that adapts as conditions change.",
+     "category": "CYBER RESILIENCE", "status": "CONCEPT",
+     "stack": ["Security architecture", "Adaptive response"], "url": ""},
+    {"id": "ai-log-analysis", "name": "AI LOG ANALYSIS", "title": "Automated AI Log Analysis System",
+     "line": "Automated event-log processing with AI-assisted security analysis.",
+     "category": "SECURITY / CLOUD", "status": "REPOSITORY NOT PUBLIC",
+     "stack": ["SIEM", "Cloud", "Async ingestion"], "url": ""},
+    {"id": "bank-marketing", "name": "BANK MARKETING ML", "title": "Predictive classification",
+     "line": "Classification study on the UCI Bank Marketing dataset.",
+     "category": "MACHINE LEARNING", "status": "REPOSITORY NOT PUBLIC",
+     "stack": ["Classification", "UCI dataset"], "url": ""}
+  ],
+  "capabilities": [
+    {"group": "AI / ML", "items": [["Py","Python",1],["Yo","YOLOv8",1],["Cv","OpenCV",1],["Vi","Computer Vision",1],["Pt","PyTorch",0],["Ml","Machine Learning",0]]},
+    {"group": "PROGRAMMING", "items": [["C","C",1],["C+","C++",1],["Py","Python",1],["Jv","Java",0],["Sq","SQL",0]]},
+    {"group": "SECURITY", "items": [["Cy","Cybersecurity",0],["Si","SIEM concepts",0],["Lg","Log analysis",0]]},
+    {"group": "WEB / CREATIVE", "items": [["Ht","HTML",1],["Cs","CSS",1],["Js","JavaScript",1],["Fl","Flask",1],["Re","React",0]]}
+  ],
+  "now": [
+    ["EXPLORE", "Intelligent systems"],
+    ["EXPERIMENT", "AI and computer vision"],
+    ["LEARN", "Cybersecurity"],
+    ["BUILD", "Personal projects, then refine them"]
+  ],
+  "records": [
+    ["HackerRank", "Problem Solving", "Intermediate certificate"],
+    ["HackerRank", "Problem Solving", "Basic certificate"],
+    ["FOSSEE · 2026", "Hardware Hackathon", "Participant, Open Source Hardware"],
+    ["Technophilia · 2026", "Prompt War", "Participant, MIT-WPU"]
+  ],
+  "archive": [
+    ["CP-All-EXPERMENTS", "C++ programming experiments"],
+    ["C-EXP-1-to-12", "Lab experiments 1 to 12 in C++"],
+    ["OOP-all-exp", "Object-oriented programming in C++"],
+    ["ADS-all-exp", "Data structures and sorting in C"],
+    ["Skill-all-exp", "HTML, CSS and JavaScript exercises"],
+    ["Hacker-rank-codes-all", "HackerRank solutions"]
+  ],
+  "closing": ["GOOD SYSTEMS BEGIN", "WITH GOOD QUESTIONS."],
+  "contact": {
+    "LinkedIn": "https://www.linkedin.com/in/sandesh-kotwal-b4353b307",
+    "GitHub": "https://github.com/sandeshkotwal118-git",
+    "HackerRank": "https://www.hackerrank.com/profile/sandeshkotwal118",
+    "Email": "",
+    "Portfolio": ""
+  }
+}
