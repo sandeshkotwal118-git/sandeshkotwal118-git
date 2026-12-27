@@ -23,7 +23,7 @@ Computer Science Engineering student exploring artificial intelligence, machine 
 <a href="https://github.com/NishadCodes18/S.U.T.R.A.-Moving-Traffic-Saving-Lives"><picture><source media="(max-width: 600px)" srcset="./sutra-mobile.svg"><img src="./sutra.svg" width="100%" alt="S.U.T.R.A.: Edge-AI traffic node that uses vision and siren audio to clear the way for emergency vehicles."></picture></a>
 
 **[S.U.T.R.A.](https://github.com/NishadCodes18/S.U.T.R.A.-Moving-Traffic-Saving-Lives)** · Team project · 5 members<br>
-Smart Urban Traffic & Response Architecture. Edge-AI traffic node that uses vision and siren audio to clear the way for emergency vehicles. Built by Nishad Patil (team lead), Sandesh Kotwal, Arnav Awatipatil, Sai Chavan and Devdatta Shahane.<br>
+Smart Urban Traffic & Response Architecture. Edge-AI traffic node that uses vision and siren audio to clear the way for emergency vehicles.<br>
 <sub>Python · YOLOv8 · OpenCV · MediaPipe · SciPy · Flask</sub>
 
 <picture><source media="(max-width: 600px)" srcset="./acre-mobile.svg"><img src="./acre.svg" width="100%" alt="A.C.R.E.: A concept for security analysis and threat response that adapts as conditions change."></picture>
